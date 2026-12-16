@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="344" viewBox="0 0 568 344" font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title>응답 루트 확인 예시</title>
+  <rect width="568" height="344" fill="white" rx="20"/>
+  <g fill="#22232c" font-size="21" font-weight="700">
+    <text x="30" y="45">응답 루트 확인</text>
+    <path d="M522 30l14 14m0-14-14 14" fill="none" stroke="#747581" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="28" y="69" width="512" height="51" fill="#f5f4ff" rx="9"/>
+  <g fill="#292b3b" font-size="16" font-weight="bold">
+    <text x="46" y="101" fill="#6549dc">Q1</text>
+    <text x="83" y="101">이번 행사에 참석하시나요?</text>
+  </g>
+  <g font-size="15" fill="#636678">
+    <text x="47" y="160">응답</text>
+    <text x="251" y="160">다음 문항</text>
+  </g>
+  <path stroke="#e5e6ed" d="M30 175H538M30 224H538M30 273H538"/>
+  <rect x="29" y="278" width="510" height="42" rx="7" fill="#eaf5ff"/>
+  <g fill="#303141" font-size="16">
+    <text x="47" y="206">예</text><text x="47" y="255">아니요</text><text x="47" y="305" fill="#1463b5">미응답</text>
+    <text x="251" y="206">Q2　참석 인원</text><text x="251" y="255">Q3　불참 사유</text><text x="251" y="305" fill="#1463b5">Q4　추가 의견</text>
+  </g>
+  <g fill="none" stroke="#9295a6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path id="arrow" d="M181 200h18m-7-6 7 6-7 6"/>
+    <use href="#arrow" y="49"/><use href="#arrow" y="99" stroke="#1463b5"/>
+  </g>
+  <circle cx="508" cy="299" r="10" fill="#287de0"/>
+  <path d="M504 299l3 3 5-6" stroke="white" fill="none" stroke-width="2" stroke-linecap="round"/>
+</svg>

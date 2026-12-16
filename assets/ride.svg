@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="344" viewBox="0 0 568 344" font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title>예상 속도와 지난 모임 평균 속도 비교 예시</title>
+  <rect width="568" height="344" rx="20" fill="#fff"/>
+  <text x="30" y="45" font-size="21" font-weight="700" fill="#172c28">한강 저녁 라이딩</text>
+  <g fill="none" stroke="#147552" stroke-width="2.6" stroke-linejoin="round">
+    <circle cx="493" cy="41" r="10"/><circle cx="529" cy="41" r="10"/>
+    <path d="M493 41l10-16 8 16h-18m18 0 10-16h-18l-3-6m-5 0h11m23 22-10-24h9"/>
+  </g>
+  <path d="M30 69H538" stroke="#e4ebe8"/>
+  <g font-size="16" fill="#445851">
+    <text x="31" y="108">공지에 적힌 예상 속도</text>
+    <text x="31" y="195">지난 모임 평균 속도</text>
+  </g>
+  <g font-weight="bold" font-size="21" text-anchor="end" fill="#152d26">
+    <text x="537" y="108">20 km/h</text>
+    <text x="537" y="195" fill="#087553">24 km/h</text>
+  </g>
+  <rect x="31" y="126" width="506" height="22" rx="11" fill="#f0f4f3"/>
+  <rect x="31" y="126" width="337" height="22" rx="11" fill="#a5beb7"/>
+  <rect x="31" y="213" width="506" height="22" rx="11" fill="#f0f4f3"/>
+  <rect x="31" y="213" width="405" height="22" rx="11" fill="#14a479"/>
+  <rect x="30" y="263" width="508" height="53" rx="10" fill="#e9f8f2"/>
+  <path d="M50 296l14-14m-10 0h10v10" stroke="#087553" fill="none" stroke-width="2.4"/>
+  <text x="78" y="296" font-size="16" font-weight="bold" fill="#07684c">지난 모임은 예상보다 시속 4km 빨랐어요.</text>
+</svg>
