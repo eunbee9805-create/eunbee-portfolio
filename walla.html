@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>왈라(Walla) 설문 제작 화면 개선 | 이은비</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="reveal.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">본문 바로가기</a>
+    <a class="skip" href="#menu">메뉴 바로가기</a>
+    <header>
+      <a class="brand" href="index.html" aria-label="Eunbee Lee 홈">
+        <svg width="32" height="25" viewBox="0 0 32 25" fill="none" aria-hidden="true">
+          <path d="M2 8Q9 1 16 8T30 8M2 16Q9 9 16 16T30 16" stroke="currentColor" stroke-width="3.7" stroke-linecap="round"/>
+        </svg>
+        Eunbee Lee
+      </a>
+      <nav id="menu" aria-label="페이지 메뉴">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="works.html" aria-current="true">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <article class="reading">
+        <a class="back" href="works.html">← 작업물 목록</a>
+        <p class="kicker">Walla</p>
+        <h1>왈라(<span class="latin">Walla</span>) 설문 제작 화면 개선</h1>
+        <p>설문 제작자가 분기를 설정한 뒤 의도한 대로 작동하는지 확인하는 과정을 다뤘어요.</p>
+        <figure class="example">
+          <img src="assets/walla.svg" alt="예, 아니요, 미응답에 따라 서로 다른 문항으로 이어지는 표" width="568" height="344">
+          <figcaption>행사 참석 여부에 따른 분기 예시입니다. 미응답을 선택하면 Q4로 이어지는 경로가 강조됩니다.</figcaption>
+        </figure>
+        <section class="reveal">
+          <h2>질문을 건너뛰면 어디로 갈까요?</h2>
+          <p>참석 여부에 따라 다른 질문을 보여주는 설문을 떠올려 보세요. ‘예’와 ‘아니요’에 연결한 질문은 기억하기 쉽지만, 응답자가 답을 건너뛰었을 때의 경로는 놓치기 쉬워요.</p>
+        </section>
+        <section class="reveal">
+          <h2>세 가지 경로를 한 표에 담았어요</h2>
+          <p>설문을 만들면서 <q>이 질문에 답하지 않으면 어디로 넘어갈까?</q>라는 궁금증을 바로 풀 수 있도록, ‘예’, ‘아니요’, ‘미응답’에 따라 다음에 나오는 문항을 한눈에 비교하는 표를 설계했어요.</p>
+          <p>선택한 질문을 표 위에 고정하고, 각 응답과 다음 문항을 같은 줄에 배치했어요. 답을 건너뛴 경우도 별도 행으로 두어 다른 선택지와 나란히 확인할 수 있게 했어요.</p>
+        </section>
+        <section class="reveal">
+          <h2>다음에 확인하고 싶은 점</h2>
+          <p>설문 제작자가 미응답 경로를 찾는 데 얼마나 걸리는지, 잘못 연결된 문항을 배포 전에 발견하는지 살펴보고 싶어요.</p>
+        </section>
+        <a class="button" href="ride.html">다음 작업 · Soccerbee <span aria-hidden="true">→</span></a>
+      </article>
+    </main>
+
+    <footer>
+      <a href="mailto:eunbee9805@gmail.com">eunbee9805@gmail.com <span aria-hidden="true">↗</span></a>
+      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
