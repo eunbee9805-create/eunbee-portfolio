@@ -1,50 +1,200 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>이은비 | 프로덕트 디자인 포트폴리오</title>
-    <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="style.css">
-    <script src="reveal.js" defer></script>
-  </head>
-  <body id="top">
-    <a class="skip" href="#main">본문 바로가기</a>
-    <a class="skip" href="#menu">메뉴 바로가기</a>
-    <header>
-      <a class="brand" href="index.html" aria-label="Eunbee Lee 홈">
-        <svg width="32" height="25" viewBox="0 0 32 25" fill="none" aria-hidden="true">
-          <path d="M2 8Q9 1 16 8T30 8M2 16Q9 9 16 16T30 16" stroke="currentColor" stroke-width="3.7" stroke-linecap="round"/>
-        </svg>
-        Eunbee Lee
-      </a>
-      <nav id="menu" aria-label="페이지 메뉴">
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="works.html">Work</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오 시안 D 스튜디오형</title>
+<meta name="claude:search" content="프로덕트 디자인 포트폴리오 홈 화면 시안입니다. 파스텔 그라데이션 히어로, 상태 칩과 큰 문장, 자동으로 흐르는 실제 프로젝트 화면 띠, 스크롤에 따라 진해지는 소개 문단, 엇갈린 프로젝트 카드, 어두운 일하는 방식 섹션으로 구성된 스튜디오형 포트폴리오입니다.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbfd,#0d1118);--ink:light-dark(#121a26,#eef1f6);--sub:light-dark(#667080,#9aa5b4);--faint:light-dark(#c3c9d2,#3a4452);--line:light-dark(#e6e9ef,#1f2733);--card:light-dark(#fff,#151c26);--brand:light-dark(#2a4fd6,#7d9bff);--deep:#0e131b;--sans:"Geist","Pretendard Variable",Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;--serif:"Instrument Serif",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:8px}
+.w{width:100%;max-width:1280px;margin:auto;padding-inline:max(16px,4.5vw)}
+.note{font-size:13px;color:var(--sub)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border-radius:99px;font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-    <main id="main">
-      <div class="masthead">
-        <h1>Eunbee <i>Lee</i></h1>
-        <p class="edition">Product Design Portfolio <span>2026</span></p>
-      </div>
-      <img class="coast" src="assets/coast.png" width="1962" height="801"
-           alt="푸른 바다와 산을 배경으로 나무 그늘이 드리운 해안길을 달리는 자전거">
-      <div class="intro reveal">
-        <p>안녕하세요. 시각디자인을 전공하고 지금은 프로덕트 디자인을 공부하는 이은비입니다.<br>
-          사람들이 화면 앞에서 잠깐 멈추는 순간에 관심이 많아요.<br>
-          그때 어떤 정보가 보이면 다음 행동을 결정하기 쉬울지 고민합니다.</p>
-        <p><span class="phrase">첫 번째 프로젝트에서는</span> 라이딩 모임을 고를 때 공지에 적힌 예상되는 정보와 지난 참가자들의 실제 주행 기록을 비교할 수 있는 화면을 만들었고, <span class="phrase">두 번째 프로젝트에서는</span> 설문을 만드는 사람이 응답에 따라 어떤 문항으로 이어지는지 한눈에 확인할 수 있도록 UI를 개선하고자 했습니다. 두 작업에서 어떤 질문을 던지고 어떻게 답을 찾았는지 <a href="works.html">작업물</a>에 담았어요.</p>
-      </div>
-    </main>
+<style>
+.ann{position:relative;z-index:40;background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:9px 16px;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.ann a{background:#7d9bff;color:#0f1d4a;font-weight:600;border-radius:99px;padding:2px 12px;font-size:13px}
+.nav{position:sticky;top:0;z-index:30;padding-block:14px}
+.nav .w{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font:400 26px/1 var(--serif);-webkit-text-stroke:.25px currentColor;letter-spacing:-.005em}.logo i{color:inherit}
+.pill{display:flex;align-items:center;gap:2px;padding:5px;border-radius:99px;background:light-dark(rgb(236 239 246/.72),rgb(26 33 44/.72));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line)}
+.pill{position:relative}
+.pill a{position:relative;z-index:1;padding:8px 16px;border-radius:99px;font-size:14px;color:var(--sub);transition:color .3s,background .2s}
+.pill a:not(.on):hover{color:var(--ink);background:var(--card)}
+.pill a.go{margin-left:4px}
+.pill a.on{color:#fff}
+.ind{position:absolute;z-index:0;top:5px;bottom:5px;left:0;width:0;border-radius:99px;background:var(--brand);transition:left .4s cubic-bezier(.2,.7,.1,1),width .4s cubic-bezier(.2,.7,.1,1)}
+@media(max-width:720px){.pill a:not(.go){display:none}}
+</style>
+<div class="ann">왈라 폼 사용성 개선 프로젝트를 새로 올렸어요<a href="#work">읽어보기</a></div>
+<header class="nav"><div class="w"><a class="logo" href="#top">Eunbee <i>Lee</i></a><nav class="pill" aria-label="주 메뉴"><a href="#about">About</a><a href="#work">Work</a><a href="#process">Process</a><a class="go on" href="#contact">연락하기</a><span class="ind" aria-hidden="true"></span></nav></div></header>
 
-    <footer>
-      <a href="mailto:eunbee9805@gmail.com">eunbee9805@gmail.com <span aria-hidden="true">↗</span></a>
-      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
-    </footer>
-  </body>
+<style>
+.hero{position:relative;margin-top:-80px;padding-top:150px;padding-bottom:56px;overflow:clip;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(38% 46% at 8% 10%,light-dark(#ffe3d2,#3a2418),transparent 70%),radial-gradient(40% 50% at 92% 0,light-dark(#dfe4ff,#1c2350),transparent 70%),radial-gradient(36% 40% at 70% 60%,light-dark(#eaf3ff,#102033),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:25% 33.3%;background-position:-2px -2px;opacity:.55;mask-image:linear-gradient(#000 40%,transparent)}
+.st{background:var(--ink);color:var(--bg)}.st b{width:7px;height:7px;border-radius:50%;background:#36d27a}
+.hero .k{font-size:clamp(20px,2vw,26px);color:var(--sub);margin:26px 0 6px;font-weight:300}
+h1{font:400 clamp(40px,5.6vw,76px)/1.12 var(--sans);letter-spacing:-.035em;margin:0;max-width:15em}
+h1 span{background:linear-gradient(90deg,var(--ink) 30%,var(--faint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hb{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-top:40px}
+.hb p{margin:0;color:var(--sub);max-width:32em}.hb p b{color:var(--ink);font-weight:500}
+.tools{display:flex;gap:18px;font-size:15px;font-weight:500;color:var(--sub);align-items:center}
+.tools small{font-weight:400;font-size:13px;margin-right:10px}
+.fade{animation:fade 1s cubic-bezier(.2,.7,.1,1) both}.fade:nth-child(2){animation-delay:.1s}.fade:nth-child(3){animation-delay:.2s}.fade:nth-child(4){animation-delay:.3s}
+@keyframes fade{from{opacity:0;filter:blur(8px);transform:translateY(14px)}}
+.ruler{position:fixed;right:18px;top:50%;translate:0 -50%;z-index:20;display:grid;gap:5px}
+.ruler i{display:block;width:12px;height:1px;background:var(--faint);transition:width .2s,background .2s}
+.ruler i.on{width:26px;background:var(--ink)}
+@media(max-width:720px){.ruler{display:none}}
+</style>
+<section class="hero" id="top"><div class="w">
+<span class="chip st fade" style="margin-top:20px"><b></b>고급 프로젝트 준비 중</span>
+<p class="k fade">Product Designer, 이은비</p>
+<h1 class="fade">사람들이 화면 앞에서 멈추는 순간을<br><span>더 쉬운 결정으로 바꿔요</span></h1>
+<div class="hb fade"><p>시각디자인을 전공하고 프로덕트 디자인을 공부하고 있어요.<br><b>데이터와 인터뷰로 문제를 좁히고, 사용성 테스트로 확인합니다.</b></p><div class="tools"><small>주로 쓰는 툴</small>Figma<span>FigJam</span><span>Notion</span></div></div>
+</div></section>
+<div class="ruler" id="ruler" aria-hidden="true"></div>
+
+<style>
+.strip{overflow:hidden;padding-block:8px 24px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:28px;width:max-content;will-change:transform}
+.strip{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.strip.drag{cursor:grabbing}
+.shot img,.shot svg{pointer-events:none;-webkit-user-drag:none}
+.shot{flex:none;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -30px rgb(18 26 38/.45);background:var(--card)}
+.shot svg,.shot img{display:block;height:300px;width:auto}
+.shot small{display:block;padding:10px 14px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+@media(max-width:720px){.shot svg,.shot img{height:200px}}
+</style>
+<div class="strip" aria-label="프로젝트 화면 미리보기"><div class="track" id="track"></div></div>
+<p class="w note" style="margin-top:20px">&gt;&gt; 이미지를 잡고 끌면 멈추고, 놓으면 다시 흘러가요</p>
+
+<style>
+.about{padding-block:clamp(96px,14vw,200px)}
+.reveal{font:400 clamp(19px,2vw,26px)/1.6 var(--sans);letter-spacing:-.015em;max-width:32em;margin:0 0 1em}
+.reveal span{color:var(--faint);transition:color .3s}.reveal span.on{color:var(--ink)}
+</style>
+<section class="w about" id="about">
+<p class="reveal" data-r>화면 앞에서 잠깐 멈추는 순간, 사람들은 무엇을 보고 다음 행동을 정할까요?</p>
+<p class="reveal" data-r>저는 그 순간에 필요한 정보가 무엇인지 설문과 인터뷰로 확인하고,<br>데이터로 문제를 좁힌 뒤, 사용성 테스트로 답을 검증하는 과정이 중요하다고 생각합니다.</p>
+<p class="reveal" data-r>예쁜 화면보다 사용자가 보고 바로 이해할 수 있는 화면을 만들고 싶습니다.</p>
+</section>
+
+<style>
+.work{padding-bottom:clamp(80px,10vw,140px)}
+.wh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:48px}
+h2{font:400 clamp(36px,4.2vw,56px)/1.15 var(--sans);letter-spacing:-.035em;margin:0}
+.wh h2{font-size:clamp(32px,3.8vw,50px)}
+.wh a{font-size:15px;color:var(--sub);border-bottom:1px solid var(--line)}
+.pg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 20px}
+.pj{display:block}
+.pj .im{border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.7,.1,1)}
+.pj:hover .im{transform:scale(.985)}
+.pj .im img{width:100%;height:100%;object-fit:cover;display:block}
+.pj .im svg,.pj .im img{width:100%;height:100%;display:block;transition:transform .7s cubic-bezier(.2,.7,.1,1)}
+.pj:hover .im svg,.pj:hover .im img{transform:scale(1.04)}
+.pj .c{font-size:14px;color:var(--sub);margin:14px 0 2px}
+.pj .t{display:flex;justify-content:space-between;align-items:start;gap:16px}
+.pj h3{font:500 22px/1.45 var(--sans);letter-spacing:-.02em;margin:0}
+.tg{background:light-dark(#eef1f6,#1d2531);color:var(--sub);flex:none}
+.p1{grid-column:2/span 10}.p2{grid-column:1/span 5;margin-top:40px}.p3{grid-column:8/span 5;margin-top:180px}
+.p3 .im{background:repeating-linear-gradient(135deg,var(--card) 0 12px,light-dark(#f3f5f9,#121821) 12px 24px);color:var(--sub);font-size:15px}
+@media(max-width:820px){.p1,.p2,.p3{grid-column:1/-1;margin-top:0}}
+</style>
+<section class="w work" id="work">
+<div class="wh"><h2>선택한 프로젝트</h2><a href="#work">전체 보기</a></div>
+<div class="pg">
+<div class="pj p1"><div class="im" id="m1"><img src="img/walla-cover.webp" alt="왈라 설문 서비스 UX 개선 표지: 캐릭터와 게시 전 확인 패널이 있는 편집 화면" width="1600" height="900"></div><p class="c">중급 프로젝트</p><div class="t"><h3>설문을 만드는 사람이 설정 실수를 게시 전에 발견하도록 왈라 폼 사용성 개선</h3><span class="chip tg">UX 리서치</span></div></div>
+<div class="pj p2"><div class="im" id="m2"><img src="img/ride-cover.webp" alt="크루비 그룹 라이딩 표지: 노란 배경의 RIDE 글자와 모임 정보·예상 주행 화면이 뜬 휴대폰 두 대" width="1600" height="900"></div><p class="c">초급 프로젝트</p><div class="t"><h3>나가기 전에 내 페이스와 맞는지<br>알 수 있는 그룹 라이딩 모임</h3><span class="chip tg">서비스 기획</span></div></div>
+<div class="pj p3"><div class="im">벤디트 협업 프로젝트 · 공개 예정</div><p class="c">고급 프로젝트</p><div class="t"><h3>숙박 서비스 UX 개선</h3><span class="chip tg">진행 예정</span></div></div>
+</div>
+</section>
+
+<style>
+.proc{background:var(--deep);color:#eef1f6;padding-block:clamp(88px,11vw,150px);border-radius:36px 36px 0 0}
+.proc .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.proc .l{grid-column:1/span 5;position:sticky;top:110px;align-self:start}
+.proc .l .chip{background:#1f2733;color:#aab4c2}
+.proc h2{color:#fff;margin-top:22px}
+.proc .l p{color:#9aa5b4;max-width:26em}
+.steps{grid-column:7/span 6;display:grid;gap:0}
+.step{padding:30px 0;border-top:1px solid #243040}
+.step em{font-style:normal;font-size:14px;color:#7d9bff}
+.step h3{font:400 26px/1.3 var(--sans);margin:6px 0 10px;color:#fff}
+.step p{margin:0 0 14px;color:#9aa5b4}
+.step ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;font-size:15px;color:#cfd6e0}
+.step li::before{content:"✓";color:#7d9bff;margin-right:8px}
+@media(max-width:820px){.proc .l,.steps{grid-column:1/-1;position:static}}
+</style>
+<section class="proc" id="process"><div class="w g">
+<div class="l"><span class="chip">Process</span><h2>문제를 좁히고, 테스트로 확인해요</h2><p>왈라 프로젝트에서 실제로 거친 순서예요.<br>다음 프로젝트에서도 이 흐름으로 일해요.</p></div>
+<div class="steps">
+<div class="step"><em>01 리서치</em><h3>무엇이 사람을 멈추게 하는지 찾기</h3><p>설문과 심층 인터뷰로 막히는 지점을 모으고, 서비스 데이터로 규모를 확인해요.</p><ul><li>설문 설계</li><li>심층 인터뷰</li><li>데이터 분석</li><li>경쟁사 분석</li></ul></div>
+<div class="step"><em>02 문제 정의</em><h3>원인을 한 문장으로 정리하기</h3><p>근본 원인에서 타깃과 핵심 기능을 정하고, 우선순위를 점수로 매겨요.</p><ul><li>페르소나</li><li>유저 저니맵</li><li>HMW</li><li>ICE 우선순위</li></ul></div>
+<div class="step"><em>03 검증</em><h3>가설을 화면으로 만들어 테스트하기</h3><p>가설마다 A/B 프로토타입을 만들고, 사용성 테스트 결과로 최종 디자인을 정해요.</p><ul><li>프로토타입</li><li>A/B 사용성 테스트</li><li>디자인 시스템</li><li>반응형 그리드</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.cta{background:var(--deep);color:#fff;text-align:center;padding-block:40px 120px}
+.cta h2{color:#fff;font-size:clamp(38px,5vw,62px)}
+.cta p{color:#9aa5b4;margin:16px 0 32px}
+.cta a{display:inline-flex;align-items:center;height:52px;padding:0 26px;border-radius:99px;background:#fff;color:var(--deep);font-weight:500}
+footer{background:var(--deep);color:#9aa5b4;font-size:14px;border-top:1px solid #1f2733}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:28px}
+footer .logo{color:#fff;font-size:22px}
+</style>
+<section class="cta" id="contact"><div class="w"><h2>같이 이야기 나눠보아요</h2><p>프로젝트나 인턴 기회가 있다면 편하게 연락주세요!</p><a href="mailto:eunbee9805@gmail.com">eunbee9805@gmail.com</a></div></section>
+<footer><div class="w"><span class="logo">Eunbee <i>Lee</i></span><span>© 2026 Eunbee Lee</span></div></footer>
+
+<script>
+{
+const phone=()=>`<svg viewBox="0 0 170 300" xmlns="http://www.w3.org/2000/svg"><rect width="170" height="300" fill="#eef2f4"/><rect x="18" y="10" width="134" height="280" rx="22" fill="#1c2730"/><rect x="25" y="17" width="120" height="266" rx="16" fill="#f7f8f6"/><rect x="35" y="34" width="60" height="9" rx="4" fill="#152635"/>${[0,1,2].map(i=>`<rect x="33" y="${54+i*74}" width="104" height="64" rx="10" fill="#fff"/><rect x="42" y="${64+i*74}" width="60" height="6" rx="3" fill="#152635"/><rect x="42" y="${80+i*74}" width="${60+i*8}" height="6" rx="3" fill="#216699"/><rect x="42" y="${94+i*74}" width="${76-i*8}" height="6" rx="3" fill="#e07a3f"/>`).join('')}</svg>`;
+const im=(f,a,w,h)=>`<img src="img/${f}.webp" alt="${a}" width="${w}" height="${h}" loading="lazy">`;
+const shots=[[im('h3-live','편집 화면 옆에 실시간 모바일 보기가 열린 왈라 편집 화면',1442,902),'왈라 편집 화면 · 응답 화면 미리보기'],[im('ttang-mock','땡처리닷컴 앱 홈 화면이 떠 있는 휴대폰 목업',1254,1254),'땡처리닷컴 · 항공권 비교 앱'],[im('h4-path2','예시 응답 표로 답과 미응답에 따른 응답 경로를 비교하는 로직 화면',1442,902),'H4 · 예시 응답으로 응답 경로 점검'],[im('journey-deck','페르소나와 6단계 행동, 페인 포인트, 감정 곡선이 담긴 왈라 유저 저니맵 장표',1600,900),'왈라 · 유저 저니맵'],[im('h2-delete','문항을 지우기 전에 끊기는 연결과 새 연결 대상을 보여 주는 확인 창',1442,902),'H2 · 문항 삭제 전 연결 확인'],[im('ab-repub','다시 게시할 때 바뀐 내용을 모아 보여 주는 AS-IS와 TO-BE 비교 장표',1600,900),'H5 · 게시 전 확인 A/B 테스트']];
+const html=shots.map(([s,c])=>`<div class="shot">${s}<small>${c}</small></div>`).join('');
+document.getElementById('track').innerHTML=html+html.replace(/class="shot"/g,'class="shot" aria-hidden="true"');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// nav: blue indicator follows the clicked / current section
+const navLinks=[...document.querySelectorAll('.pill a')],ind=document.querySelector('.ind');
+const setOn=el=>{navLinks.forEach(l=>{l.classList.toggle('on',l===el);l.toggleAttribute('aria-current',l===el)});if(el&&el.offsetParent){ind.style.left=el.offsetLeft+'px';ind.style.width=el.offsetWidth+'px'}};
+let lock=0;
+navLinks.forEach(l=>l.addEventListener('click',()=>{setOn(l);lock=Date.now()+900}));
+const spy=()=>{if(Date.now()<lock)return;const y=innerHeight*.4;let cur=navLinks[navLinks.length-1];
+for(const l of navLinks){const sec=document.querySelector(l.getAttribute('href'));if(sec&&sec.getBoundingClientRect().top<y&&sec.getBoundingClientRect().bottom>y)cur=l}
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=navLinks[navLinks.length-1];
+setOn(cur)};
+addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});addEventListener('resize',()=>setOn(document.querySelector('.pill a.on')));
+requestAnimationFrame(()=>setOn(document.querySelector('.pill a.on')));
+// draggable marquee
+const strip=document.querySelector('.strip'),track=document.getElementById('track');
+let off=0,half=0,drag=false,lx=0,last=performance.now();
+const measure=()=>{half=track.scrollWidth/2};measure();addEventListener('resize',measure);
+track.querySelectorAll('img').forEach(i=>{i.addEventListener('load',measure);i.draggable=false});
+const wrap=()=>{if(!half)return;while(off<=-half)off+=half;while(off>0)off-=half};
+const step=t=>{const dt=Math.min(t-last,50);last=t;if(!drag&&!reduce){off-=dt*0.045;}wrap();track.style.transform=`translateX(${off}px)`;requestAnimationFrame(step)};requestAnimationFrame(step);
+strip.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;strip.classList.add('drag');strip.setPointerCapture(e.pointerId)});
+strip.addEventListener('pointermove',e=>{if(!drag)return;off+=e.clientX-lx;lx=e.clientX});
+const up=()=>{drag=false;strip.classList.remove('drag')};
+strip.addEventListener('pointerup',up);strip.addEventListener('pointercancel',up);strip.addEventListener('lostpointercapture',up);
+// word reveal
+const words=[];for(const p of document.querySelectorAll('[data-r]')){p.innerHTML=p.innerHTML.split('<br>').map(t=>t.trim().split(' ').map(w=>`<span>${w}</span>`).join(' ')).join('<br>');words.push(...p.querySelectorAll('span'))}
+// ruler
+const ru=document.getElementById('ruler');ru.innerHTML='<i></i>'.repeat(24);const ticks=[...ru.children];
+const onScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight,p=max>0?scrollY/max:0,n=Math.round(p*(ticks.length-1));ticks.forEach((t,i)=>t.classList.toggle('on',i==n));
+const lim=innerHeight*.72;for(const s of words){s.classList.toggle('on',reduce||s.getBoundingClientRect().top<lim)}};
+addEventListener('scroll',()=>requestAnimationFrame(onScroll),{passive:true});onScroll();
+}
+</script>
+</body>
 </html>
