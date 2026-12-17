@@ -1,0 +1,58 @@
+/* 디자인 토큰: 색상·글자 크기·간격·모서리는 여기 변수만 사용 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fbfbfd,#0d1118);
+  --ink:light-dark(#121a26,#eef1f6);
+  --sub:light-dark(#667080,#9aa5b4);
+  --faint:light-dark(#c3c9d2,#3a4452);
+  --line:light-dark(#e6e9ef,#1f2733);
+  --card:light-dark(#fff,#151c26);
+  --brand:light-dark(#2a4fd6,#7d9bff);
+  --deep:#0e131b;
+  --sans:"Geist","Pretendard Variable",Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;
+  --serif:"Instrument Serif",serif;
+  /* 포인트 색 */
+  --accent-soft:#b8c7ff;      /* 공지 띠 '읽어보기' 배경 */
+  --accent-ink:#0f1d4a;       /* 공지 띠 '읽어보기' 글자 */
+  --accent-on-deep:#7d9bff;   /* 어두운 섹션 위 포인트(단계 번호, 체크) */
+  --ok:#36d27a;               /* 상태 칩 점 */
+  --white:#fff;
+  --mask-solid:#000;          /* mask-image 불투명 영역 (색으로 보이지 않음) */
+  /* 히어로 그라데이션 */
+  --hero-peach:light-dark(#ffe3d2,#3a2418);
+  --hero-lilac:light-dark(#dfe4ff,#1c2350);
+  --hero-sky:light-dark(#eaf3ff,#102033);
+  /* 보조 면 */
+  --tag-bg:light-dark(#eef1f6,#1d2531);
+  --stripe:light-dark(#f3f5f9,#121821);
+  /* 어두운 섹션(일하는 방식, 연락처, 푸터) 위 글자와 선 */
+  --on-deep:#eef1f6;
+  --on-deep-sub:#9aa5b4;
+  --on-deep-muted:#aab4c2;
+  --on-deep-list:#cfd6e0;
+  --on-deep-line:#1f2733;
+  --on-deep-rule:#243040;
+  /* 글자 크기 */
+  --fs-note:13px;
+  --fs-menu:14px;
+  --fs-body:16px;
+  --fs-card:22px;
+  --fs-step:26px;
+  --fs-lead:clamp(20px,2vw,26px);
+  --fs-reveal:clamp(19px,2vw,26px);
+  --fs-h1:clamp(40px,5.6vw,76px);
+  --fs-h2:clamp(36px,4.2vw,56px);
+  --fs-h2-work:clamp(32px,3.8vw,50px);
+  --fs-h2-cta:clamp(31px,3.8vw,50px);
+  /* 간격 */
+  --space-about:clamp(96px,14vw,200px);
+  --space-work:clamp(80px,10vw,140px);
+  --space-proc:clamp(88px,11vw,150px);
+  --gap-strip:28px;
+  /* 모서리 */
+  --r-pill:99px;
+  --r-shot:18px;
+  --r-card:22px;
+  --r-section:36px;
+  --serif-kr:"Noto Serif KR",serif;
+}
