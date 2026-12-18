@@ -19,10 +19,10 @@
   --white:#fff;
   --mask-solid:#000;          /* mask-image 불투명 영역 (색으로 보이지 않음) */
   /* 히어로 그라데이션 */
-  /* 이전 버전: 피치 #ffe3d2 · 라일락 #dfe4ff · 하늘 #eaf3ff */
-  --hero-1:light-dark(#d6f3e8,#0f2a24);   /* 민트 (왼쪽 위) */
-  --hero-2:light-dark(#dde3ff,#1a2150);   /* 페리윙클 (오른쪽 위) */
-  --hero-3:light-dark(#fff2d4,#2a2310);   /* 버터 (가운데 아래) */
+  /* 다른 버전 (12/18 시도): 민트 #d6f3e8 · 페리윙클 #dde3ff · 버터 #fff2d4 */
+  --hero-1:light-dark(#ffe3d2,#3a2418);   /* 피치 (왼쪽 위) */
+  --hero-2:light-dark(#dfe4ff,#1c2350);   /* 라일락 (오른쪽 위) */
+  --hero-3:light-dark(#eaf3ff,#102033);   /* 하늘 (가운데 아래) */
   /* 보조 면 */
   --tag-bg:light-dark(#eef1f6,#1d2531);
   --stripe:light-dark(#f3f5f9,#121821);
